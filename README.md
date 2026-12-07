@@ -8,6 +8,12 @@
 
 **Прокси (Proxy)** — класс `LoggingProxy` в пакете `logging`. Стоит между клиентом и реальным логгером (`ConsoleLogger`, `FileLogger`, `NullLogger`) и позволяет менять логгер и формат вывода прямо во время работы программы, не трогая остальной код.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9aa27ca7-c750-48cb-a975-94e00f2d2d38" alt="UML-диаграмма"/>
+  <br/>
+  <em>UML-диаграмма подсистемы логирования (паттерны Adapter и Proxy)</em>
+
+
 ## Единицы измерения
 
 - Цена — целые рубли (`Price`), бонусы тоже в рублях.
